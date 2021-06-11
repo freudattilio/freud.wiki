@@ -1,0 +1,1 @@
+Hello, I, brazilian guy from the technology will start to publish the codes that I have been studying related Salesforce, Embedded Systems, Java, and why not, Learning Machine. So if this is the first time that you came for this repository, feel free to keep in touch.
